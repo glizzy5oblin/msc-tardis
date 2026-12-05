@@ -73,6 +73,14 @@ dematerialises, flies through the vortex and lands somewhere else in Peräjärvi
 
 <table>
   <tr>
+    <td width="50%"><img src="docs/screens/coral-room.jpg" alt="The coral console room from the door ramp"><br><sub><b>Coral console room.</b> Roundels, coral struts and the time rotor, seen from the door ramp.</sub></td>
+    <td width="50%"><img src="docs/screens/coral-console.jpg" alt="The coral console up close, with the seat beside it"><br><sub><b>Coral console.</b> Keypad, keyboard, levers and the monitor, with the seat beside it.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screens/coral-box-closed.jpg" alt="The police box at the roadside with its doors shut"><br><sub><b>Outside.</b> Just a police box at the side of the road.</sub></td>
+    <td width="50%"><img src="docs/screens/coral-box-open.jpg" alt="The police box with its doors open onto the coral room"><br><sub><b>Bigger on the inside.</b> Open the doors and the coral room is right there.</sub></td>
+  </tr>
+  <tr>
     <td width="50%"><img src="docs/screens/exterior.jpg" alt="The TARDIS in the home yard"><br><sub><b>Home yard.</b> The box where you left it.</sub></td>
     <td width="50%"><img src="docs/screens/flight.jpg" alt="The TARDIS flying over the lake"><br><sub><b>In flight.</b> Piloted over the lake, with the flight readout.</sub></td>
   </tr>
@@ -87,10 +95,6 @@ dematerialises, flies through the vortex and lands somewhere else in Peräjärvi
   <tr>
     <td width="50%"><img src="docs/screens/2010-console.jpg" alt="The 2010 console room from the door"><br><sub><b>2010 room.</b> Amber walls, the stair and the console, seen from the door.</sub></td>
     <td width="50%"><img src="docs/screens/2010-controls.jpg" alt="The 2010 console on its glass floor"><br><sub><b>2010 console.</b> Levers, dials and the monitor, over a glass floor lit teal from below.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="docs/screens/custom-room.jpg" alt="The custom coral interior"><br><sub><b>Custom interior.</b> Roundels, coral pillars and the time rotor.</sub></td>
-    <td width="50%"><img src="docs/screens/custom-console.jpg" alt="The custom console and seat"><br><sub><b>Custom console.</b> With a seat, a monitor and the panels.</sub></td>
   </tr>
 </table>
 
