@@ -47,8 +47,8 @@
 ## Credits
 
 - MSC-TARDIS by [glizzy5oblin](https://github.com/glizzy5oblin)
-- [2010 TARDIS Extension](https://steamcommunity.com/sharedfiles/filedetails/?id=590296269) models by Vyacheslav Talanov
-- [TARDIS](https://github.com/AmyJeanes/TARDIS) models by AmyJeanes
+- 2010 console room: models adapted from [2010 TARDIS Extension](https://steamcommunity.com/sharedfiles/filedetails/?id=590296269) by Vyacheslav Talanov
+- Toyota console room: models adapted from [TARDIS](https://github.com/AmyJeanes/TARDIS) by AmyJeanes
 
 ## About
 
@@ -80,10 +80,6 @@ dematerialises, flies through the vortex and lands somewhere else in Peräjärvi
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screens/coral-room.jpg" alt="The coral console room from the door ramp"><br><sub><b>Coral console room.</b> Roundels, coral struts and the time rotor, seen from the door ramp.</sub></td>
-    <td width="50%"><img src="docs/screens/coral-console.jpg" alt="The coral console up close, with the seat beside it"><br><sub><b>Coral console.</b> Keypad, keyboard, levers and the monitor, with the seat beside it.</sub></td>
-  </tr>
-  <tr>
     <td width="50%"><img src="docs/screens/coral-box-closed.jpg" alt="The police box at the roadside with its doors shut"><br><sub><b>Outside.</b> Just a police box at the side of the road.</sub></td>
     <td width="50%"><img src="docs/screens/coral-box-open.jpg" alt="The police box with its doors open onto the coral room"><br><sub><b>Bigger on the inside.</b> Open the doors and the coral room is right there.</sub></td>
   </tr>
@@ -92,16 +88,20 @@ dematerialises, flies through the vortex and lands somewhere else in Peräjärvi
     <td width="50%"><img src="docs/screens/flight.jpg" alt="The TARDIS flying over the lake"><br><sub><b>In flight.</b> Piloted over the lake, with the flight readout.</sub></td>
   </tr>
   <tr>
+    <td width="50%"><img src="docs/screens/coral-room.jpg" alt="The coral console room from the door ramp"><br><sub><b>Coral console room.</b> Roundels, coral struts and the time rotor, seen from the door ramp.</sub></td>
+    <td width="50%"><img src="docs/screens/coral-console.jpg" alt="The coral console up close, with the seat beside it"><br><sub><b>Coral console.</b> Keypad, keyboard, levers and the monitor, with the seat beside it.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screens/2010-console.jpg" alt="The 2010 console room from the door"><br><sub><b>2010 room.</b> Amber walls, the stair and the console, seen from the door.</sub></td>
+    <td width="50%"><img src="docs/screens/2010-controls.jpg" alt="The 2010 console on its glass floor"><br><sub><b>2010 console.</b> Levers, dials and the monitor, over a glass floor lit teal from below.</sub></td>
+  </tr>
+  <tr>
     <td width="50%"><img src="docs/screens/toyota-console.jpg" alt="The Toyota console from the door"><br><sub><b>Toyota console.</b> Every control sits where the original puts it.</sub></td>
     <td width="50%"><img src="docs/screens/toyota-monitor.jpg" alt="The Toyota monitor and time rotor base"><br><sub><b>Monitor.</b> Destination, step, brake, stability and fuel.</sub></td>
   </tr>
   <tr>
     <td width="50%"><img src="docs/screens/toyota-flight.jpg" alt="The monitor during flight"><br><sub><b>Under way.</b> The monitor follows the flight state.</sub></td>
     <td width="50%"><img src="docs/screens/toyota-handbrake.jpg" alt="Looking at the handbrake lever"><br><sub><b>Controls you use.</b> Look at one and press Use.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="docs/screens/2010-console.jpg" alt="The 2010 console room from the door"><br><sub><b>2010 room.</b> Amber walls, the stair and the console, seen from the door.</sub></td>
-    <td width="50%"><img src="docs/screens/2010-controls.jpg" alt="The 2010 console on its glass floor"><br><sub><b>2010 console.</b> Levers, dials and the monitor, over a glass floor lit teal from below.</sub></td>
   </tr>
 </table>
 
