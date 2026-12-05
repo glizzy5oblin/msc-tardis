@@ -361,6 +361,10 @@ what happened. Add `output_log.txt` from the game folder if you can.
 
 ## Credits
 
+- The 2010 console room's models are adapted from the Garry's Mod addon
+  [2010 TARDIS Extension](https://steamcommunity.com/sharedfiles/filedetails/?id=590296269), originally created by
+  Vyacheslav Talanov, with contributions from Artiom Parygin, Mrkykun and Wilburforce. They were converted from Source models
+  for this mod and are used with the author's permission.
 - The console computer's lettering is rendered from [Cascadia Mono](https://github.com/microsoft/cascadia-code) by Microsoft,
   under the SIL Open Font License 1.1.
 - Some textures were made or redrawn with generative models on [fal](https://fal.ai): the coral room's walls, pillars, dome,
