@@ -48,6 +48,7 @@
 
 - MSC-TARDIS by [glizzy5oblin](https://github.com/glizzy5oblin)
 - [2010 TARDIS Extension](https://steamcommunity.com/sharedfiles/filedetails/?id=590296269) models by Vyacheslav Talanov
+- [TARDIS](https://github.com/AmyJeanes/TARDIS) models by AmyJeanes
 
 ## About
 
